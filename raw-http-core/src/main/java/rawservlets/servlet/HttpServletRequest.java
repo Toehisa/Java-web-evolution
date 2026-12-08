@@ -1,4 +1,6 @@
-package com.evolution.web.first;
+package rawservlets.servlet;
+
+import rawservlets.infrastructure.UriComponents;
 
 import java.io.BufferedReader;
 import java.io.IOException;

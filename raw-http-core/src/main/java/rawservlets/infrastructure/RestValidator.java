@@ -1,6 +1,7 @@
-package com.evolution.web.first;
+package rawservlets.infrastructure;
 
-import com.evolution.web.ServerConfiguration;
+import com.evolution.web.rawservlets.ServerConfiguration;
+import rawservlets.servlet.HttpServletRequest;
 
 import java.io.IOException;
 import java.net.URLDecoder;

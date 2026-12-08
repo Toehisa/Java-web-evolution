@@ -1,4 +1,4 @@
-package com.evolution.web.first;
+package rawservlets.infrastructure;
 
 public final class UriComponents {
     private final String path;
