@@ -6,7 +6,8 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
-        <module name="Java-web-evolution" />
+        <module name="user-jdbc-service" />
+        <module name="raw-http-core" />
       </profile>
     </annotationProcessing>
   </component>
