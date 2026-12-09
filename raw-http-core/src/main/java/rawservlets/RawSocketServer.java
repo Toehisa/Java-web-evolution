@@ -1,6 +1,8 @@
-package com.evolution.web.first;
+package rawservlets;
 
-import com.evolution.web.ServerConfiguration;
+import rawservlets.infrastructure.RestValidator;
+import rawservlets.servlet.HttpServletRequest;
+import rawservlets.servlet.HttpServletResponse;
 
 import java.io.IOException;
 import java.net.ServerSocket;
