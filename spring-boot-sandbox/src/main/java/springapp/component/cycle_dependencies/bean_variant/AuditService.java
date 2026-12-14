@@ -4,9 +4,6 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import springapp.component.cycle_dependencies.bean_variant.infrastructure.AuditStorage;
 
-import java.util.ArrayList;
-import java.util.List;
-
 @Service
 public class AuditService {
     private static final int ALERT_THRESHOLD = 3;
