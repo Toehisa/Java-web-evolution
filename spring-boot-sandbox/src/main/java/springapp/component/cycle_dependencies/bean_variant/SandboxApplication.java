@@ -5,7 +5,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.context.ConfigurableApplicationContext;
 import springapp.component.bean_scope_primary_quailifier.NotificationService;
 
-@SpringBootApplication
+//@SpringBootApplication
 public class SandboxApplication {
     public static void main(String[] args) {
         try (ConfigurableApplicationContext context = SpringApplication.run(SandboxApplication.class, args)) {

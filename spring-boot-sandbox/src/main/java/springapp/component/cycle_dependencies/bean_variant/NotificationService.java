@@ -13,7 +13,12 @@ public class NotificationService {
     private final NotificationChannel urgentChannel;
 
     @Autowired
-    public NotificationService(MessageFormatter messageFormatter, NotificationChannel defaultChannel, @Qualifier("smsChannel") NotificationChannel urgentChannel) {
+    public NotificationService(
+            @Qualifier("smsChannel")
+            NotificationChannel urgentChannel,
+            MessageFormatter messageFormatter,
+            NotificationChannel defaultChannel
+    ) {
         this.messageFormatter = messageFormatter;
         this.defaultChannel = defaultChannel;
         this.urgentChannel = urgentChannel;
