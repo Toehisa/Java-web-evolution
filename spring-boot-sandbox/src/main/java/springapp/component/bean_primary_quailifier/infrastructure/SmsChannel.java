@@ -1,4 +1,4 @@
-package springapp.component.bean_scope_primary_quailifier.infrastructure;
+package springapp.component.bean_primary_quailifier.infrastructure;
 
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Component;

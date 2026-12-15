@@ -1,10 +1,10 @@
-package springapp.component.bean_scope_primary_quailifier;
+package springapp.component.bean_primary_quailifier;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Service;
-import springapp.component.bean_scope_primary_quailifier.infrastructure.MessageFormatter;
-import springapp.component.bean_scope_primary_quailifier.infrastructure.NotificationChannel;
+import springapp.component.bean_primary_quailifier.infrastructure.MessageFormatter;
+import springapp.component.bean_primary_quailifier.infrastructure.NotificationChannel;
 
 
 @Service

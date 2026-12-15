@@ -1,7 +1,6 @@
-package springapp.component.bean_scope_primary_quailifier;
+package springapp.component.bean_primary_quailifier;
 
 import org.springframework.boot.SpringApplication;
-import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.context.ConfigurableApplicationContext;
 
 //@SpringBootApplication
