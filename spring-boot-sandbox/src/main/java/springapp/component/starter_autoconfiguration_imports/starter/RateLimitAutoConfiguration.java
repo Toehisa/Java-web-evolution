@@ -2,15 +2,26 @@ package springapp.component.starter_autoconfiguration_imports.starter;
 
 import org.springframework.boot.autoconfigure.AutoConfiguration;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean;
+import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
+import org.springframework.boot.context.properties.EnableConfigurationProperties;
 import org.springframework.context.annotation.Bean;
 
 
 @AutoConfiguration
+@EnableConfigurationProperties(RateLimitProperties.class)
+@ConditionalOnProperty(
+        prefix = "app.rate-limit",
+        name = "enabled",
+        havingValue = "true",
+        matchIfMissing = true
+)
 public class RateLimitAutoConfiguration {
+
     @Bean
     @ConditionalOnMissingBean(RateLimiter.class)
-    public RateLimiter rateLimiter() {
-        System.out.println("Работает кастомный RateLimiter!");
+    public RateLimiter rateLimiter(RateLimitProperties properties) {
+        System.out.println("Работает дефолтный RateLimiter!");
+        System.out.println("properties.enabled: " + properties.enabled());
         return key -> true;
     }
 }
