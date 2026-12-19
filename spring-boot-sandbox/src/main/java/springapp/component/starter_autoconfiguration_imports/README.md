@@ -9,4 +9,4 @@ org.springframework.boot.autoconfigure.AutoConfiguration.imports:
 Стандартный путь для импортируемых автоконфигураций
 
 в org.springframework.boot.autoconfigure.AutoConfiguration.imports прописываем файл автоконфигурации:
-springapp.component.starter_autoconfiguration_init.starter.RateLimitAutoConfiguration
+springapp.component.starter_autoconfiguration_imports.starter.RateLimitAutoConfiguration

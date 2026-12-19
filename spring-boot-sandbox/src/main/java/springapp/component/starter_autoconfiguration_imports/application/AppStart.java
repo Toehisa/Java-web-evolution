@@ -1,9 +1,9 @@
-package springapp.component.starter_autoconfiguration_init.application;
+package springapp.component.starter_autoconfiguration_imports.application;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.context.ConfigurableApplicationContext;
-import springapp.component.starter_autoconfiguration_init.starter.RateLimiter;
+import springapp.component.starter_autoconfiguration_imports.starter.RateLimiter;
 
 @SpringBootApplication
 public class AppStart {

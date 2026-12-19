@@ -1,4 +1,4 @@
-package springapp.component.starter_autoconfiguration_init.starter;
+package springapp.component.starter_autoconfiguration_imports.starter;
 
 import org.springframework.boot.autoconfigure.AutoConfiguration;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean;
