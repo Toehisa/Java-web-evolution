@@ -8,7 +8,13 @@
         <outputRelativeToContentRoot value="true" />
         <module name="user-jdbc-service" />
         <module name="raw-http-core" />
+        <module name="spring-boot-sandbox" />
       </profile>
     </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="spring-boot-sandbox" options="-parameters" />
+    </option>
   </component>
 </project>
