@@ -1,11 +1,12 @@
-package springapp.component.spring_kafka.user.kafka;
+package springapp.component.spring_kafka.user.kafka.producer;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.kafka.core.KafkaTemplate;
 import org.springframework.stereotype.Component;
 import org.springframework.transaction.event.TransactionPhase;
 import org.springframework.transaction.event.TransactionalEventListener;
-import springapp.component.spring_mvc.user.entity.User;
+import springapp.component.spring_kafka.user.kafka.event.UserCreatedEvent;
+import springapp.component.spring_kafka.user.kafka.topic.UserTopicConfig;
 
 @Component
 public class UserEventProducer {

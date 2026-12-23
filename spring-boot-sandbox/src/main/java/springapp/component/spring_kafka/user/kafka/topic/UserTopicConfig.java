@@ -1,4 +1,4 @@
-package springapp.component.spring_kafka.user.kafka;
+package springapp.component.spring_kafka.user.kafka.topic;
 
 import org.apache.kafka.clients.admin.NewTopic;
 import org.springframework.context.annotation.Bean;

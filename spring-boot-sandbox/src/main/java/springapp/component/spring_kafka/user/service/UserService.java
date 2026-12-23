@@ -7,13 +7,10 @@ import org.springframework.transaction.annotation.Transactional;
 import springapp.component.spring_kafka.user.dto.CreateUserRequest;
 import springapp.component.spring_kafka.user.dto.UserResponse;
 import springapp.component.spring_kafka.user.entity.User;
-import springapp.component.spring_kafka.user.kafka.UserCreatedEvent;
-import springapp.component.spring_kafka.user.kafka.UserEventProducer;
+import springapp.component.spring_kafka.user.kafka.event.UserCreatedEvent;
 import springapp.component.spring_kafka.user.repository.UserRepository;
 
 import java.time.Instant;
-import java.util.List;
-import java.util.Optional;
 import java.util.UUID;
 
 @Service

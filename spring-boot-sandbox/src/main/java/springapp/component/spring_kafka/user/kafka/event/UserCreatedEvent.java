@@ -1,4 +1,4 @@
-package springapp.component.spring_kafka.user.kafka;
+package springapp.component.spring_kafka.user.kafka.event;
 
 import java.time.Instant;
 import java.util.UUID;
